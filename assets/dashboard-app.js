@@ -440,7 +440,7 @@
     const orderedRows = sortedItems.map((item) => buildOrUpdateRow(item));
     const applyReorder = () => {
       for (const row of orderedRows) {
-        if (typeof dom.tbody.moveBefore === "function") {
+        if (row.parentNode === dom.tbody && typeof dom.tbody.moveBefore === "function") {
           dom.tbody.moveBefore(row, null);
         } else {
           dom.tbody.appendChild(row);
@@ -511,7 +511,7 @@
     const ih = H - pad.t - pad.b;
 
     const maxG = Math.max(45, ...items.map((x) => Math.min(75, Number(x.record.calibration?.ntmEpsGrowthPct || 0)) + 5));
-    const minG = Math.min(0, ...items.map((x) => Number(x.record.calibration?.ntmEpsGrowthPct || 0)) - 2);
+    const minG = Math.min(0, ...items.map((x) => Number(x.record.calibration?.ntmEpsGrowthPct || 0) - 2));
     const maxPe = Math.max(28, ...items.map((x) => x.metrics.forwardPe + 2));
     const minPe = 3;
 

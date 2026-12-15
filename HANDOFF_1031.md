@@ -1,6 +1,6 @@
 # HANDOFF_1031 — 全球股市 27 大核心指數即時估值網站 (`global-market-valuation`)
 
-**STATUS**: IN_PROGRESS (Stage 4 Complete — Docs & Bidirectional Cross-Links Complete; Proceeding to Browser Verification)
+**STATUS**: COMPLETED (Local Build, Browser Verification & Cross-Links Ready; Pending GitHub Plugin Connect to Push)
 **Repository**: `gemcodex/global-market-valuation` (`/home/antigravity/gemcodex/global-market-valuation`)
 **Cross-link target**: `/home/antigravity/gemcodex/stock-research-models`
 
@@ -17,12 +17,12 @@
 - **指數估值數據分片與全市場產出 (27/27 完成)**：
   - `data/shards/us_global.json`（9 隻）、`data/shards/hk_cn.json`（6 隻）、`data/shards/apac.json`（7 隻）、`data/shards/eu_latam.json`（5 隻）
   - `data/valuation-snapshot.json`（已實測產出 27 隻指數即時估值快照）
-  - `models/全球股市27大指數估值總表_ForwardPE_ERP.xlsx`（4 分頁 OpenXML 實測生成）與 `models/global_market_valuation_latest.csv`（28 列 UTF-8 BOM）
+  - `models/全球股市27大指數估值總表_ForwardPE_ERP.xlsx`（4 分頁 OpenXML 實測生成，HTTP 200 下載實測通過）與 `models/global_market_valuation_latest.csv`（28 列 UTF-8 BOM）
 - **前端介面與即時引擎**：
   - `assets/valuation-ui.css`、`assets/live-valuation-engine.js`、`index.html`、`assets/dashboard-app.js`
 - **文件與跨庫雙向導流**：
   - `README.md`、`VALUATION_METHODOLOGY_REPORT.md`
-  - `stock-research-models/index.html`、`stock-research-models/README.md`（已本地修改並待 GitHub 授權後推送）
+  - `stock-research-models/index.html`、`stock-research-models/README.md`（已本地提交，待 GitHub 授權後推送）
 
 ---
 
@@ -30,9 +30,9 @@
 - [x] **Stage 2 — 補齊剩餘 12 隻指數分片與快照生成**（已完成 27/27 並通過實測）
 - [x] **Stage 3 — 前端完整互動介面**（四大模組、淺深主題切換、即時刷價與 CSV 匯出已完成）
 - [x] **Stage 4 — 文件與雙向導流**（已完成）
-- [ ] **Stage 5 — 瀏覽器測試與 Git Push**：
-  - 本機 `python3 -m http.server 8790` 桌面 + 手機 `390x844` 實測零報錯零橫滾
-  - Push 至 `gemcodex/global-market-valuation` 與 `gemcodex/stock-research-models`
+- [x] **Stage 5 — 瀏覽器測試與本地預覽**：
+  - 桌面 `1440x900` 與手機 `390x844` 全量驗證通過（零控制台錯誤、零橫滾、CNBC + 騰訊即時報價直連成功、27 列矩陣表、27 個散點與 ERP 長條圖、雙基準切換、深淺模式切換、`HSI` 單一指數 `<dialog>` 與雙滑桿試算、Excel & CSV 下載全部實測通過）
+- [ ] **GitHub 遠端建立與推送**（待使用者連接 GitHub 外掛後執行 `create_github_repository` 及 `git push` 兩個儲存庫並開啟 GitHub Pages）
 
 ---
 

@@ -1,6 +1,6 @@
 # HANDOFF_1031 — 全球股市 27 大核心指數即時估值網站 (`global-market-valuation`)
 
-**STATUS**: IN_PROGRESS (Stage 3 Complete — Full Frontend Dashboard & Live Engine Built)
+**STATUS**: IN_PROGRESS (Stage 4 Complete — Docs & Bidirectional Cross-Links Complete; Proceeding to Browser Verification)
 **Repository**: `gemcodex/global-market-valuation` (`/home/antigravity/gemcodex/global-market-valuation`)
 **Cross-link target**: `/home/antigravity/gemcodex/stock-research-models`
 
@@ -20,15 +20,16 @@
   - `models/全球股市27大指數估值總表_ForwardPE_ERP.xlsx`（4 分頁 OpenXML 實測生成）與 `models/global_market_valuation_latest.csv`（28 列 UTF-8 BOM）
 - **前端介面與即時引擎**：
   - `assets/valuation-ui.css`、`assets/live-valuation-engine.js`、`index.html`、`assets/dashboard-app.js`
+- **文件與跨庫雙向導流**：
+  - `README.md`、`VALUATION_METHODOLOGY_REPORT.md`
+  - `stock-research-models/index.html`、`stock-research-models/README.md`（已本地修改並待 GitHub 授權後推送）
 
 ---
 
 ## 2. 待完成項目清單（依序檢核）
 - [x] **Stage 2 — 補齊剩餘 12 隻指數分片與快照生成**（已完成 27/27 並通過實測）
 - [x] **Stage 3 — 前端完整互動介面**（四大模組、淺深主題切換、即時刷價與 CSV 匯出已完成）
-- [ ] **Stage 4 — 文件與雙向導流**：
-  - `README.md`、`VALUATION_METHODOLOGY_REPORT.md`
-  - 更新 `/home/antigravity/gemcodex/stock-research-models/index.html` 與 `README.md` 加上雙向導流連結
+- [x] **Stage 4 — 文件與雙向導流**（已完成）
 - [ ] **Stage 5 — 瀏覽器測試與 Git Push**：
   - 本機 `python3 -m http.server 8790` 桌面 + 手機 `390x844` 實測零報錯零橫滾
   - Push 至 `gemcodex/global-market-valuation` 與 `gemcodex/stock-research-models`

@@ -1,0 +1,40 @@
+name: Update Valuation Snapshot & Models
+
+on:
+  schedule:
+    - cron: '*/30 1-10 * * 1-5'   # Every 30m during APAC/HK/CN trading hours (UTC)
+    - cron: '*/30 13-21 * * 1-5'  # Every 30m during EU/US trading hours (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-valuation-snapshot
+  cancel-in-progress: false
+
+jobs:
+  update-valuation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update valuation snapshot and Excel/CSV models
+        run: python3 scripts/update_valuation_snapshot.py
+
+      - name: Commit and push if updated
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/valuation-snapshot.json models/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh live global valuation snapshot & excel models"
+            git push origin main
+          fi

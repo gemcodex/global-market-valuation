@@ -1,0 +1,17 @@
+{
+  "name": "全球股市估值總控台",
+  "short_name": "全球估值",
+  "description": "全球 27 大主要指數即時 Forward P/E、10年歷史估值通道、ERP 股權風險溢價與均值回歸研究總控台",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f2942",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

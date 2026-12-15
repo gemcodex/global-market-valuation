@@ -1,0 +1,760 @@
+[
+  {
+    "id": "HSI",
+    "order": 10,
+    "nameZh": "恒生指數",
+    "nameEn": "Hang Seng Index",
+    "region": "HK_CN",
+    "regionLabel": "中港市場",
+    "flag": "🇭🇰",
+    "currency": "HKD",
+    "quoteSpec": {
+      "cnbc": ".HSI",
+      "qt": "hkHSI",
+      "yahoo": "^HSI",
+      "etfProxy": "2800.HK",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "香港 10Y 外匯基金債券",
+      "cnbcYieldSym": "HK10Y-HK",
+      "baselineYieldPct": 3.829
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 22126.36,
+      "refForwardPe": 9.23,
+      "refTrailingPe": 12.39,
+      "impliedForwardEps": 2397.2221,
+      "impliedTrailingEps": 1785.8241,
+      "pb": 1.0,
+      "impliedBvps": 22126.36,
+      "dividendYieldPct": 3.3,
+      "impliedDps": 730.1699,
+      "ntmEpsGrowthPct": 11.7,
+      "ytdChangePct": -13.7,
+      "primarySource": "Siblis Research / Hang Seng Indexes / Wind",
+      "methodologyNote": "12M Forward P/E 採 Siblis Research 2026-11-30 (9.55x @ 22,902.43) 按指數變動(-3.39%)校準至 2026-12-15 收盤 22,126.36（另對照興業證券/彭博 11月底 9.44x 折算約 9.12x）；Trailing P/E 12.39x 與股息率 3.30% 來自恒指公司官方 11 月底月報 (12.82x / 3.19%) 價格校準（Wind 全成分 TTM PE 約 9.98x、股息率 3.70%）；P/B 1.00x 來自 Wind/蛋卷 (12-11 1.01x 校準)；NTM EPS 增長 11.7% 採高盛 11月指數調整測算之 2027-2028 EPS CAGR。2016–2025 年末遠期 PE 序列直取 Siblis 歷史庫，年中點位結合恒指收盤價與預期 EPS 插值。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 11.14,
+      "sdForwardPe": 1.84,
+      "minForwardPe": 9.1,
+      "maxForwardPe": 15.57,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 11.27
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 11.41
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 11.66
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 11.15
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 9.83
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 10.74
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 10.49
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 9.3
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 15.57
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 15.54
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 11.93
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 11.58
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 10.91
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 10.27
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 9.12
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 9.1
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 9.74
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 11.0
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 13.75
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 10.4
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 9.23
+        }
+      ]
+    }
+  },
+  {
+    "id": "HSTECH",
+    "order": 11,
+    "nameZh": "恒生科技指數",
+    "nameEn": "Hang Seng TECH Index",
+    "region": "HK_CN",
+    "regionLabel": "中港市場",
+    "flag": "🇭🇰",
+    "currency": "HKD",
+    "quoteSpec": {
+      "cnbc": null,
+      "qt": "hkHSTECH",
+      "yahoo": "HSTECH.HK",
+      "etfProxy": "3033.HK",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "香港 10Y 外匯基金債券",
+      "cnbcYieldSym": "HK10Y-HK",
+      "baselineYieldPct": 3.829
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 3596.52,
+      "refForwardPe": 12.82,
+      "refTrailingPe": 17.29,
+      "impliedForwardEps": 280.5398,
+      "impliedTrailingEps": 208.0116,
+      "pb": 2.01,
+      "impliedBvps": 1789.3134,
+      "dividendYieldPct": 1.32,
+      "impliedDps": 47.4741,
+      "ntmEpsGrowthPct": 33.5,
+      "ytdChangePct": -34.8,
+      "primarySource": "Goldman Sachs / Wind / Hang Seng Indexes / BlackRock 3067.HK",
+      "methodologyNote": "恒生科技指數於 2020 年 7 月正式發布，歷史序列覆蓋 2020Q3–2026Q4（含發布前後回測基準，14 個半年度點位）。2026-12-07 指數重大擴容由 30 隻增至 50 隻（納入寧德時代、立訊精密等硬科技與製造龍頭），使前瞻估值顯著下移：Forward P/E 12.82x 採高盛 12月擴容測算(12.4x 依 12-15 收盤 3,596.52 價格校準；擴容前舊口徑彭博頭條 12M Fwd P/E 約 18.26x)；Trailing P/E 17.29x、P/B 2.01x、股息率 1.32% 採擴容後 Wind/蛋卷 12-11 實時口徑校準（對照恒指公司 11-30 擴容前官方 TTM 24.35x 及 iShares 3067.HK 12-11 數據 15.22x / PB 1.83x）；NTM EPS CAGR 33.5% 採高盛擴容後 2027–2028 測算。"
+    },
+    "history10Y": {
+      "period": "2020Q3–2026Q4",
+      "meanForwardPe": 22.88,
+      "sdForwardPe": 8.07,
+      "minForwardPe": 12.82,
+      "maxForwardPe": 39.2,
+      "series": [
+        {
+          "date": "2020-06",
+          "fwdPe": 35.5
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 39.2
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 34.5
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 26.8
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 23.5
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 20.2
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 19.6
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 18.2
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 16.8
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 18.5
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 19.1
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 19.8
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 15.8
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 12.82
+        }
+      ]
+    }
+  },
+  {
+    "id": "HSCEI",
+    "order": 12,
+    "nameZh": "恒生國企指數",
+    "nameEn": "Hang Seng China Enterprises",
+    "region": "HK_CN",
+    "regionLabel": "中港市場",
+    "flag": "🇭🇰",
+    "currency": "HKD",
+    "quoteSpec": {
+      "cnbc": ".HSCE",
+      "qt": "hkHSCEI",
+      "yahoo": "^HSCE",
+      "etfProxy": "2828.HK",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "香港 10Y 外匯基金債券",
+      "cnbcYieldSym": "HK10Y-HK",
+      "baselineYieldPct": 3.829
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 7535.62,
+      "refForwardPe": 8.84,
+      "refTrailingPe": 11.15,
+      "impliedForwardEps": 852.4457,
+      "impliedTrailingEps": 675.8404,
+      "pb": 0.87,
+      "impliedBvps": 8661.6322,
+      "dividendYieldPct": 3.1,
+      "impliedDps": 233.6042,
+      "ntmEpsGrowthPct": 12.8,
+      "ytdChangePct": -15.5,
+      "primarySource": "Hang Seng Indexes / Goldman Sachs / Wind / Morningstar",
+      "methodologyNote": "12M Forward P/E 8.84x 採高盛 12月季檢報告 (擴容調整後 8.9x 按 12-15 收盤 7,535.62 校準)，NTM EPS 增長 12.8% 採同份報告 2027–2028 EPS CAGR；Trailing P/E 11.15x 與股息率 3.10% 來自恒指公司官方 2026-11-30 月報 (11.41x / 3.03% @ 7,708.72) 按點位(-2.25%)校準（Wind/蛋卷 12-11 全口徑 TTM 9.11x、股息率 3.39%、歷史分位約 40%–60%）；P/B 0.87x 採 Wind/蛋卷 12-11 口徑。10年均值 ~8.99x 對齊 CIMB 10Y 均值 9.0x 及恒指公司 2024–2025 區間。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 8.99,
+      "sdForwardPe": 0.88,
+      "minForwardPe": 7.6,
+      "maxForwardPe": 11.18,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 8.4
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 8.96
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 9.8
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 9.06
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 8.1
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 8.64
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 8.8
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 8.8
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 10.6
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 11.18
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 9.2
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 8.9
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 8.1
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 8.1
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 7.6
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 8.2
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 8.9
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 9.6
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 10.2
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 8.9
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 8.84
+        }
+      ]
+    }
+  },
+  {
+    "id": "CSI300",
+    "order": 13,
+    "nameZh": "滬深 300 指數",
+    "nameEn": "CSI 300 Index",
+    "region": "HK_CN",
+    "regionLabel": "中港市場",
+    "flag": "🇨🇳",
+    "currency": "CNY",
+    "quoteSpec": {
+      "cnbc": null,
+      "qt": "sh000300",
+      "yahoo": "000300.SS",
+      "etfProxy": "ASHR",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "中國 10Y 國債",
+      "cnbcYieldSym": "CN10Y-CN",
+      "baselineYieldPct": 1.504
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 3991.33,
+      "refForwardPe": 11.36,
+      "refTrailingPe": 13.24,
+      "impliedForwardEps": 351.3495,
+      "impliedTrailingEps": 301.46,
+      "pb": 1.33,
+      "impliedBvps": 3001.0,
+      "dividendYieldPct": 3.13,
+      "impliedDps": 124.9286,
+      "ntmEpsGrowthPct": 16.5,
+      "ytdChangePct": -13.8,
+      "primarySource": "CSIndex / Tencent Finance / Wind / OCBC / FactSet",
+      "methodologyNote": "Trailing P/E 13.24x 採騰訊財經 2026-12-15 實時收盤數據（對照中證指數官網 11-30 月報 13.37x 及 Wind 12-11 13.37x）；Forward P/E 11.36x 採 OCBC 華僑銀行研究 2026-10-02 (12.4x @ 4,357.60) 按指數回落(-8.41%)校準至 3,991.33，與 FactSet 12-10 一致預期約 16%–19% 盈利修復高度脗合；P/B 1.33x 與股息率 3.13% 採 Wind/蛋卷 12-11 實時校準（中證官網 11-30 PB 1.31x、股息率 2.61%）。YTD -13.8% 依據中證官網 11-30 年初至今 -11.14% 接續至 12-15 價格表現計算（含股息全收益約 -11.9%）。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 12.38,
+      "sdForwardPe": 1.47,
+      "minForwardPe": 10.1,
+      "maxForwardPe": 15.8,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 12.1
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 13.07
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 13.9
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 12.05
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 10.1
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 12.24
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 12.2
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 12.4
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 15.8
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 14.8
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 13.8
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 12.81
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 11.2
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 11.0
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 10.2
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 10.4
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 11.8
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 12.1
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 13.5
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 13.2
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 11.36
+        }
+      ]
+    }
+  },
+  {
+    "id": "SSE",
+    "order": 14,
+    "nameZh": "上證綜合指數",
+    "nameEn": "SSE Composite Index",
+    "region": "HK_CN",
+    "regionLabel": "中港市場",
+    "flag": "🇨🇳",
+    "currency": "CNY",
+    "quoteSpec": {
+      "cnbc": ".SSEC",
+      "qt": "sh000001",
+      "yahoo": "000001.SS",
+      "etfProxy": "000001.SS",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "中國 10Y 國債",
+      "cnbcYieldSym": "CN10Y-CN",
+      "baselineYieldPct": 1.504
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 3627.56,
+      "refForwardPe": 12.3,
+      "refTrailingPe": 16.5,
+      "impliedForwardEps": 294.9236,
+      "impliedTrailingEps": 219.8521,
+      "pb": 1.39,
+      "impliedBvps": 2609.7554,
+      "dividendYieldPct": 2.94,
+      "impliedDps": 106.6503,
+      "ntmEpsGrowthPct": 14.5,
+      "ytdChangePct": -8.6,
+      "primarySource": "Siblis Research / SSE / Legulegu / Tencent Finance",
+      "methodologyNote": "Forward P/E 12.30x 採 Siblis Research 2026-11-30 (12.46x @ 3,674.49) 按指數變動(-1.28%)校準至 2026-12-15 收盤 3,627.56；Trailing P/E 16.50x 採騰訊財經 12-15 實時市盈率（與 Siblis 經調整歸一化口徑 16.53x 一致，上交所剔除虧損股口徑約 15.97x）；P/B 1.39x 與股息率 2.94% 來自樂咕樂股 12-14 上證全市場口徑（10Y PB 約 25% 分位）。NTM EPS 增長採市場機構一致預期 ~14.5%（註：Siblis 靜態與遠期口徑差異隱含低基數修復逾 34%）。2016–2025 年末遠期 PE 直取 Siblis 歷史數據。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 13.2,
+      "sdForwardPe": 1.81,
+      "minForwardPe": 10.0,
+      "maxForwardPe": 17.06,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 14.3
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 14.08
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 13.99
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 11.72
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 10.0
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 12.04
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 12.43
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 13.3
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 17.06
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 16.21
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 15.19
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 13.45
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 11.63
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 11.8
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 10.74
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 11.12
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 13.05
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 13.18
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 14.93
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 14.6
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 12.3
+        }
+      ]
+    }
+  },
+  {
+    "id": "MSCICN",
+    "order": 15,
+    "nameZh": "MSCI 中國指數",
+    "nameEn": "MSCI China",
+    "region": "HK_CN",
+    "regionLabel": "中港市場",
+    "flag": "🇨🇳",
+    "currency": "USD",
+    "quoteSpec": {
+      "cnbc": "MCHI",
+      "qt": "usMCHI",
+      "yahoo": "MCHI",
+      "etfProxy": "MCHI",
+      "isEtfQuoted": true
+    },
+    "bondSpec": {
+      "labelZh": "中國 10Y 國債",
+      "cnbcYieldSym": "CN10Y-CN",
+      "baselineYieldPct": 1.504
+    },
+    "calibration": {
+      "asOfDate": "2026-12-14",
+      "refPrice": 46.82,
+      "refForwardPe": 9.17,
+      "refTrailingPe": 11.48,
+      "impliedForwardEps": 5.1058,
+      "impliedTrailingEps": 4.0784,
+      "pb": 1.24,
+      "impliedBvps": 37.7581,
+      "dividendYieldPct": 2.74,
+      "impliedDps": 1.2829,
+      "ntmEpsGrowthPct": 13.6,
+      "ytdChangePct": -22.1,
+      "primarySource": "MSCI Official Factsheet / iShares MCHI / Goldman Sachs / JPMorgan",
+      "methodologyNote": "採 MSCI China Index (Index Code 302400) 官方 2026-11-30 Factsheet 基準（Forward P/E 9.35x、Trailing P/E 11.71x、P/BV 1.26x、Dividend Yield 2.69%），按 iShares MSCI China ETF (MCHI) 2026-11-30 ($47.75) 至 2026-12-14 美股常規收盤 ($46.82, -1.95%) 等比例價格校準；即時報價追蹤 MCHI (isEtfQuoted: true) 並以隱含每股基準連動 MSCI 中國估值倍數（MCHI 年初至今價格跌幅 -22.1%，MSCI China USD 淨總回報約 -20.7%）。NTM EPS 增長 13.6% 採 JPMorgan / IBES 共識；10年遠期 PE 均值 11.59x 對齊渣打 11.6x 與大華繼顯 11.4x，現處約 -1.25SD 深度低估區間（對齊摩通 -1.3SD 與高盛 11月評估）。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 11.59,
+      "sdForwardPe": 1.93,
+      "minForwardPe": 8.6,
+      "maxForwardPe": 15.85,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 11.3
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 12.48
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 13.6
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 12.59
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 9.8
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 11.01
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 11.8
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 13.2
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 15.8
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 15.85
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 11.9
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 11.29
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 10.3
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 9.7
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 8.6
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 9.5
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 10.6
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 11.3
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 12.4
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 11.2
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 9.17
+        }
+      ]
+    }
+  }
+]

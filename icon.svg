@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="navyBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2942"/>
+      <stop offset="100%" stop-color="#081726"/>
+    </linearGradient>
+    <linearGradient id="emeraldBand" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="cyanLine" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="markerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base rounded navy tile -->
+  <rect width="512" height="512" rx="112" fill="url(#navyBg)"/>
+  <rect x="34" y="34" width="444" height="444" rx="88" fill="none" stroke="rgba(148,163,184,0.20)" stroke-width="5"/>
+
+  <!-- Subtle stylized globe motif -->
+  <g fill="none" stroke="#38bdf8" stroke-linecap="round">
+    <circle cx="256" cy="256" r="154" stroke-opacity="0.34" stroke-width="6"/>
+    <ellipse cx="256" cy="256" rx="74" ry="154" stroke-opacity="0.22" stroke-width="4.5"/>
+    <line x1="102" y1="256" x2="410" y2="256" stroke-opacity="0.20" stroke-width="4.5"/>
+    <path d="M124 176 Q256 204 388 176" stroke-opacity="0.18" stroke-width="4"/>
+    <path d="M124 336 Q256 308 388 336" stroke-opacity="0.18" stroke-width="4"/>
+  </g>
+
+  <!-- Valuation Channel (+/-1SD band + mean trajectory) -->
+  <path d="M104 334 C166 320, 206 276, 256 254 C306 232, 348 196, 408 176 L408 238 C348 258, 306 292, 256 314 C206 336, 166 376, 104 390 Z" fill="url(#emeraldBand)"/>
+
+  <!-- Upper / Lower SD channel dashed rails -->
+  <path d="M104 334 C166 320, 206 276, 256 254 C306 232, 348 196, 408 176" fill="none" stroke="#10b981" stroke-opacity="0.65" stroke-width="4.5" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <path d="M104 390 C166 376, 206 336, 256 314 C306 292, 348 258, 408 238" fill="none" stroke="#10b981" stroke-opacity="0.65" stroke-width="4.5" stroke-dasharray="10 10" stroke-linecap="round"/>
+
+  <!-- 10Y Mean valuation line -->
+  <path d="M104 362 C166 348, 206 306, 256 284 C306 262, 348 227, 408 207" fill="none" stroke="url(#cyanLine)" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- Live valuation indicator bars & glowing spot -->
+  <rect x="136" y="294" width="22" height="58" rx="6" fill="#10b981" fill-opacity="0.45"/>
+  <rect x="192" y="254" width="22" height="72" rx="6" fill="#38bdf8" fill-opacity="0.55"/>
+  <rect x="304" y="198" width="22" height="74" rx="6" fill="#10b981" fill-opacity="0.72"/>
+
+  <circle cx="348" cy="227" r="36" fill="url(#markerGlow)"/>
+  <circle cx="348" cy="227" r="14" fill="#0f2942" stroke="#38bdf8" stroke-width="6"/>
+  <circle cx="348" cy="227" r="6" fill="#10b981"/>
+</svg>

@@ -1,0 +1,919 @@
+[
+  {
+    "id": "N225",
+    "order": 16,
+    "nameZh": "日經 225 指數",
+    "nameEn": "Nikkei 225",
+    "region": "APAC",
+    "regionLabel": "亞太市場",
+    "flag": "🇯🇵",
+    "currency": "JPY",
+    "quoteSpec": {
+      "cnbc": ".N225",
+      "qt": null,
+      "yahoo": "^N225",
+      "etfProxy": "EWJ",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "日本 10Y 國債",
+      "cnbcYieldSym": "JP10Y-JP",
+      "baselineYieldPct": 2.562
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 58198.21,
+      "refForwardPe": 13.95,
+      "refTrailingPe": 17.61,
+      "impliedForwardEps": 4171.9147,
+      "impliedTrailingEps": 3304.8387,
+      "pb": 2.15,
+      "impliedBvps": 27068.9349,
+      "dividendYieldPct": 1.68,
+      "impliedDps": 977.7299,
+      "ntmEpsGrowthPct": 26.2,
+      "ytdChangePct": 18.4,
+      "primarySource": "Siblis Research (Nov 2026) / Nikkei Indexes / JPX",
+      "methodologyNote": "以 Siblis Research 2026-11-30 日經 225 基準（Forward P/E 13.95x、Trailing P/E 17.61x、年比盈利增長 +23%）結合 2026-12-15 收盤點位 58,198.21 校準；反映企業改革回購與 AI 硬體資本開支帶動之 NTM EPS 高增。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 17.15,
+      "sdForwardPe": 2.45,
+      "minForwardPe": 11.96,
+      "maxForwardPe": 23.4,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 18.1
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 17.4
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 17.2
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 15.6
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 13.4
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 14.8
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 16.9
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 21.8
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 23.4
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 19.2
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 15.5
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 13.1
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 11.96
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 14.9
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 13.79
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 16.2
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 14.64
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 15.9
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 16.87
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 15.2
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 13.95
+        }
+      ]
+    }
+  },
+  {
+    "id": "TOPIX",
+    "order": 17,
+    "nameZh": "日本東證指數 (TOPIX)",
+    "nameEn": "TOPIX",
+    "region": "APAC",
+    "regionLabel": "亞太市場",
+    "flag": "🇯🇵",
+    "currency": "JPY",
+    "quoteSpec": {
+      "cnbc": ".TOPX",
+      "qt": null,
+      "yahoo": "^TOPX",
+      "etfProxy": "1306.T",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "日本 10Y 國債",
+      "cnbcYieldSym": "JP10Y-JP",
+      "baselineYieldPct": 2.562
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 3785.84,
+      "refForwardPe": 13.65,
+      "refTrailingPe": 16.4,
+      "impliedForwardEps": 277.3509,
+      "impliedTrailingEps": 230.8439,
+      "pb": 1.52,
+      "impliedBvps": 2490.6842,
+      "dividendYieldPct": 2.25,
+      "impliedDps": 85.1814,
+      "ntmEpsGrowthPct": 19.0,
+      "ytdChangePct": 16.2,
+      "primarySource": "JPX TOPIX Monthly / Nomura & Goldman Sachs Japan Research (2026)",
+      "methodologyNote": "TOPIX 東證全市場指數（CNBC .TOPX 實時追蹤，3,785.84 點）。涵蓋日本金融與大型製造業，受惠於東證 P/B 改革、股份回購創新高及 Goldman 預估 FY2026 EPS +19% 增長。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 14.4,
+      "sdForwardPe": 1.95,
+      "minForwardPe": 11.2,
+      "maxForwardPe": 18.9,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 15.4
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 14.9
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 15.2
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 13.8
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 11.9
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 12.6
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 14.1
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 17.4
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 18.9
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 16.3
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 13.9
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 12.1
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 11.2
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 13.6
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 13.3
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 14.8
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 14.1
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 14.9
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 15.3
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 14.5
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 13.65
+        }
+      ]
+    }
+  },
+  {
+    "id": "TAIEX",
+    "order": 18,
+    "nameZh": "台灣加權指數",
+    "nameEn": "TAIEX",
+    "region": "APAC",
+    "regionLabel": "亞太市場",
+    "flag": "🇹🇼",
+    "currency": "TWD",
+    "quoteSpec": {
+      "cnbc": ".TWII",
+      "qt": null,
+      "yahoo": "^TWII",
+      "etfProxy": "EWT",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "台灣 10Y 公債",
+      "cnbcYieldSym": null,
+      "baselineYieldPct": 1.85
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 36102.06,
+      "refForwardPe": 14.96,
+      "refTrailingPe": 20.22,
+      "impliedForwardEps": 2413.2393,
+      "impliedTrailingEps": 1785.4629,
+      "pb": 2.65,
+      "impliedBvps": 13623.4189,
+      "dividendYieldPct": 2.45,
+      "impliedDps": 884.5005,
+      "ntmEpsGrowthPct": 35.2,
+      "ytdChangePct": 23.5,
+      "primarySource": "Siblis Research TWSE (Nov 2026) / TWSE / Investing.com TW10YT",
+      "methodologyNote": "以 Siblis Research TWSE 基準（Forward P/E 14.96x、Trailing P/E 20.22x）校準 36,102.06 點；台灣 10Y 公債殖利率採 Investing.com 核實基準 1.850%（因 CNBC 無 TW10Y-TW 報價，故 cnbcYieldSym 設為 null）。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 15.1,
+      "sdForwardPe": 2.15,
+      "minForwardPe": 10.6,
+      "maxForwardPe": 19.6,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 13.8
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 14.2
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 14.5
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 13.9
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 12.4
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 14.6
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 16.2
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 17.8
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 19.6
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 16.8
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 14.4
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 11.4
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 10.6
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 14.8
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 16.5
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 18.2
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 17.5
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 16.9
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 17.71
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 16.1
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 14.96
+        }
+      ]
+    }
+  },
+  {
+    "id": "KOSPI",
+    "order": 19,
+    "nameZh": "韓國綜合指數 (KOSPI)",
+    "nameEn": "KOSPI",
+    "region": "APAC",
+    "regionLabel": "亞太市場",
+    "flag": "🇰🇷",
+    "currency": "KRW",
+    "quoteSpec": {
+      "cnbc": ".KS11",
+      "qt": null,
+      "yahoo": "^KS11",
+      "etfProxy": "EWY",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "韓國 10Y 國債",
+      "cnbcYieldSym": "KR10Y-KR",
+      "baselineYieldPct": 3.588
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 5010.04,
+      "refForwardPe": 4.55,
+      "refTrailingPe": 7.73,
+      "impliedForwardEps": 1101.1077,
+      "impliedTrailingEps": 648.1294,
+      "pb": 1.48,
+      "impliedBvps": 3385.1622,
+      "dividendYieldPct": 1.95,
+      "impliedDps": 97.6958,
+      "ntmEpsGrowthPct": 69.9,
+      "ytdChangePct": 28.4,
+      "primarySource": "Siblis Research KOSPI (Nov 2026) / Mirae Asset / KRX",
+      "methodologyNote": "2026 年受三星與 SK 海力士 HBM4/DRAM 盈利爆發性上調帶動，KRX 市場 NTM EPS 大幅跳升而指數自年內高點 9,385 回撤至 5,010.04，令 Forward P/E 壓縮至 4.55x 極度折價區（Siblis Nov 報 3.39x、Mirae Asset Sep 報 5.0x–5.6x）。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 10.2,
+      "sdForwardPe": 2.05,
+      "minForwardPe": 4.55,
+      "maxForwardPe": 14.5,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 9.8
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 9.6
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 9.2
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 8.7
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 8.4
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 10.8
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 11.7
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 13.4
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 14.5
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 12.1
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 10.6
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 9.1
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 10.4
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 11.9
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 10.8
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 9.9
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 8.6
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 9.5
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 10.01
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 5.6
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 4.55
+        }
+      ]
+    }
+  },
+  {
+    "id": "NIFTY50",
+    "order": 20,
+    "nameZh": "印度 Nifty 50 指數",
+    "nameEn": "Nifty 50",
+    "region": "APAC",
+    "regionLabel": "亞太市場",
+    "flag": "🇮🇳",
+    "currency": "INR",
+    "quoteSpec": {
+      "cnbc": ".NSEI",
+      "qt": null,
+      "yahoo": "^NSEI",
+      "etfProxy": "INDA",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "印度 10Y 國債",
+      "cnbcYieldSym": "IN10Y-IN",
+      "baselineYieldPct": 7.193
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 25900.6,
+      "refForwardPe": 20.24,
+      "refTrailingPe": 22.95,
+      "impliedForwardEps": 1279.6739,
+      "impliedTrailingEps": 1128.5664,
+      "pb": 3.18,
+      "impliedBvps": 8144.8428,
+      "dividendYieldPct": 1.32,
+      "impliedDps": 341.8879,
+      "ntmEpsGrowthPct": 13.4,
+      "ytdChangePct": 4.2,
+      "primarySource": "Siblis Research NIFTY 50 (Nov 2026) / NSE Indices / Craytheon",
+      "methodologyNote": "採 Siblis Research 2026-11-30 NIFTY 50 基準（Forward P/E 20.24x、Trailing P/E 22.95x）及 Craytheon / NSE 12月 P/B 3.18x、股息率 1.32%；印度 10Y 國債殖利率高企 7.19%，致當地口徑 ERP 處於負區間。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 20.45,
+      "sdForwardPe": 2.15,
+      "minForwardPe": 16.5,
+      "maxForwardPe": 24.8,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 17.2
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 18.9
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 19.6
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 19.2
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 18.4
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 19.8
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 20.4
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 21.9
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 24.8
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 23.2
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 21.8
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 19.4
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 20.1
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 20.3
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 21.2
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 21.9
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 21.6
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 21.8
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 22.52
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 20.6
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 20.24
+        }
+      ]
+    }
+  },
+  {
+    "id": "ASX200",
+    "order": 21,
+    "nameZh": "澳洲 S&P/ASX 200",
+    "nameEn": "S&P/ASX 200",
+    "region": "APAC",
+    "regionLabel": "亞太市場",
+    "flag": "🇦🇺",
+    "currency": "AUD",
+    "quoteSpec": {
+      "cnbc": ".AXJO",
+      "qt": null,
+      "yahoo": "^AXJO",
+      "etfProxy": "EWA",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "澳洲 10Y 國債",
+      "cnbcYieldSym": "AU10Y-AU",
+      "baselineYieldPct": 4.671
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 8838.3,
+      "refForwardPe": 18.01,
+      "refTrailingPe": 20.28,
+      "impliedForwardEps": 490.744,
+      "impliedTrailingEps": 435.8136,
+      "pb": 2.28,
+      "impliedBvps": 3876.4474,
+      "dividendYieldPct": 3.35,
+      "impliedDps": 296.0831,
+      "ntmEpsGrowthPct": 12.6,
+      "ytdChangePct": 5.8,
+      "primarySource": "Siblis Research Australia (Nov 2026) / Morningstar EWA",
+      "methodologyNote": "採 Siblis Research 澳洲大型股基準（Forward P/E 18.01x、Trailing P/E 20.28x）及 iShares EWA 核實股息率 3.35%、P/B 2.28x；銀行與鐵礦資源權重高且 RBA 高利率壓抑估值擴張。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 16.9,
+      "sdForwardPe": 1.8,
+      "minForwardPe": 13.8,
+      "maxForwardPe": 20.8,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 15.8
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 15.5
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 16.0
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 15.7
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 14.3
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 16.4
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 17.6
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 19.4
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 20.8
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 18.9
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 17.5
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 14.2
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 13.8
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 14.9
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 16.2
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 17.4
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 18.2
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 18.4
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 18.62
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 18.3
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 18.01
+        }
+      ]
+    }
+  },
+  {
+    "id": "STI",
+    "order": 22,
+    "nameZh": "新加坡海峽時報指數",
+    "nameEn": "Straits Times Index (STI)",
+    "region": "APAC",
+    "regionLabel": "亞太市場",
+    "flag": "🇸🇬",
+    "currency": "SGD",
+    "quoteSpec": {
+      "cnbc": ".STI",
+      "qt": null,
+      "yahoo": "^STI",
+      "etfProxy": "EWS",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "新加坡 10Y 國債 (SGS)",
+      "cnbcYieldSym": null,
+      "baselineYieldPct": 2.155
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 4759.52,
+      "refForwardPe": 14.08,
+      "refTrailingPe": 15.61,
+      "impliedForwardEps": 338.0341,
+      "impliedTrailingEps": 304.902,
+      "pb": 1.35,
+      "impliedBvps": 3525.5704,
+      "dividendYieldPct": 4.6,
+      "impliedDps": 218.9379,
+      "ntmEpsGrowthPct": 10.9,
+      "ytdChangePct": 13.8,
+      "primarySource": "FSMOne Singapore Outlook 2027 (Dec 10, 2026) / Investing.com SG10YT",
+      "methodologyNote": "以 FSMOne 2026-12-10 報告（STI 2026E EPS 338.1、2025 EPS 305.0、預期股息率 4.60%）對齊 4,759.52 點計算 Forward P/E 14.08x；新加坡 10Y SGS 採 Investing.com 核實 2.155%（因 CNBC SG10Y-SG 為債券價格指數 0.57 而非殖利率，故設為 null）。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 12.85,
+      "sdForwardPe": 1.45,
+      "minForwardPe": 10.5,
+      "maxForwardPe": 15.8,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 13.2
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 13.5
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 13.8
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 12.9
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 12.1
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 12.6
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 12.8
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 14.5
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 15.2
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 13.9
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 12.8
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 11.9
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 11.2
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 10.8
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 10.5
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 11.4
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 12.2
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 13.1
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 13.6
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 15.8
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 14.08
+        }
+      ]
+    }
+  }
+]

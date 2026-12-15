@@ -1,6 +1,6 @@
 # HANDOFF_1031 — 全球股市 27 大核心指數即時估值網站 (`global-market-valuation`)
 
-**STATUS**: IN_PROGRESS (Stage 1 Checkpoint)
+**STATUS**: IN_PROGRESS (Stage 2 Complete — 27/27 Indices Snapshot & Excel/CSV Generated)
 **Repository**: `gemcodex/global-market-valuation` (`/home/antigravity/gemcodex/global-market-valuation`)
 **Cross-link target**: `/home/antigravity/gemcodex/stock-research-models`
 
@@ -14,17 +14,15 @@
   - `scripts/update_valuation_snapshot.py`（CNBC JSON + 騰訊 `qt.gtimg.cn` + Yahoo Chart + WSJ `window.__STATE__` 即時美股 Forward P/E 爬蟲）
   - `.github/workflows/update-valuation-snapshot.yml`
   - `.github/workflows/deploy-pages.yml`
-- **指數估值數據分片 (15/27 完成)**：
-  - `data/shards/us_global.json`（9 隻：`ACWI`, `WORLD`, `EM`, `SPX`, `SPXEW`, `NDX`, `DJI`, `RUT`, `SOX`）
-  - `data/shards/hk_cn.json`（6 隻：`HSI`, `HSTECH`, `HSCEI`, `CSI300`, `SSE`, `MSCICN`）
+- **指數估值數據分片與全市場產出 (27/27 完成)**：
+  - `data/shards/us_global.json`（9 隻）、`data/shards/hk_cn.json`（6 隻）、`data/shards/apac.json`（7 隻）、`data/shards/eu_latam.json`（5 隻）
+  - `data/valuation-snapshot.json`（已實測產出 27 隻指數即時估值快照）
+  - `models/全球股市27大指數估值總表_ForwardPE_ERP.xlsx`（4 分頁 OpenXML 實測生成）與 `models/global_market_valuation_latest.csv`（28 列 UTF-8 BOM）
 
 ---
 
 ## 2. 待完成項目清單（依序檢核）
-- [ ] **Stage 2 — 補齊剩餘 12 隻指數分片與快照生成**：
-  - `data/shards/apac.json`（7 隻：`N225`, `TOPIX`, `TAIEX`, `KOSPI`, `NIFTY50`, `ASX200`, `STI`）
-  - `data/shards/eu_latam.json`（5 隻：`STOXX600`, `DAX`, `FTSE100`, `CAC40`, `IBOV`）
-  - 執行 `python3 scripts/update_valuation_snapshot.py` 產出 `data/valuation-snapshot.json`（27 隻）、`models/全球股市27大指數估值總表_ForwardPE_ERP.xlsx` 與 `models/global_market_valuation_latest.csv`
+- [x] **Stage 2 — 補齊剩餘 12 隻指數分片與快照生成**（已完成 27/27 並通過實測）
 - [ ] **Stage 3 — 前端完整互動介面**：
   - `assets/valuation-ui.css`（機構級設計、`color-scheme: light dark` + `light-dark()` + Fallback、手機 `390px` 零橫滾）
   - `assets/live-valuation-engine.js`（`window.GlobalValuationEngine`：每 60 秒 CNBC CORS + `qt.gtimg.cn` 刷價重算 Forward PE / 分位 / PEG / ERP + CSV 匯出）

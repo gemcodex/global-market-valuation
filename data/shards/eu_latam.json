@@ -1,0 +1,657 @@
+[
+  {
+    "id": "STOXX600",
+    "order": 23,
+    "nameZh": "歐洲 STOXX 600 指數",
+    "nameEn": "STOXX Europe 600",
+    "region": "EU_LATAM",
+    "regionLabel": "歐洲與拉美",
+    "flag": "🇪🇺",
+    "currency": "EUR",
+    "quoteSpec": {
+      "cnbc": ".STOXX",
+      "qt": null,
+      "yahoo": "^STOXX",
+      "etfProxy": "VGK",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "歐元區基準 10Y 德債",
+      "cnbcYieldSym": "DE10Y-DE",
+      "baselineYieldPct": 3.107
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 635.15,
+      "refForwardPe": 13.38,
+      "refTrailingPe": 15.4,
+      "impliedForwardEps": 47.4701,
+      "impliedTrailingEps": 41.2435,
+      "pb": 2.08,
+      "impliedBvps": 305.3606,
+      "dividendYieldPct": 3.17,
+      "impliedDps": 20.1343,
+      "ntmEpsGrowthPct": 15.0,
+      "ytdChangePct": 6.8,
+      "primarySource": "Midgard Finance (Dec 8, 2026) / FactSet Europe / Goldman Sachs",
+      "methodologyNote": "以 Midgard Finance 2026-12-08（STOXX 600 @ 655.24、Fwd P/E 13.80x、Div Yield 3.07%）隨最新點位 635.15 按比例重算為 Forward P/E 13.38x；歐元區無風險利率採德國 10Y 國債 DE10Y-DE。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 14.2,
+      "sdForwardPe": 1.65,
+      "minForwardPe": 11.4,
+      "maxForwardPe": 18.2,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 14.7
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 15.1
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 14.8
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 13.9
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 12.2
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 13.6
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 14.9
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 17.5
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 18.2
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 16.8
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 15.4
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 12.1
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 11.4
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 12.8
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 13.1
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 13.8
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 13.9
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 14.4
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 14.6
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 14.8
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 13.38
+        }
+      ]
+    }
+  },
+  {
+    "id": "DAX",
+    "order": 24,
+    "nameZh": "德國 DAX 40 指數",
+    "nameEn": "DAX 40",
+    "region": "EU_LATAM",
+    "regionLabel": "歐洲與拉美",
+    "flag": "🇩🇪",
+    "currency": "EUR",
+    "quoteSpec": {
+      "cnbc": ".GDAXI",
+      "qt": null,
+      "yahoo": "^GDAXI",
+      "etfProxy": "EWG",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "德國 10Y 聯邦國債",
+      "cnbcYieldSym": "DE10Y-DE",
+      "baselineYieldPct": 3.107
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 25155.43,
+      "refForwardPe": 14.34,
+      "refTrailingPe": 16.68,
+      "impliedForwardEps": 1754.2141,
+      "impliedTrailingEps": 1508.1193,
+      "pb": 1.72,
+      "impliedBvps": 14625.25,
+      "dividendYieldPct": 2.65,
+      "impliedDps": 666.6189,
+      "ntmEpsGrowthPct": 16.3,
+      "ytdChangePct": 11.2,
+      "primarySource": "Siblis Research DAX 40 (Nov 2026) / Deutsche Börse / iShares EWG",
+      "methodologyNote": "採 Siblis Research 2026-11-30 DAX 40 基準（Forward P/E 14.34x、Trailing P/E 16.68x）；德國財政刺激與工業國防投資支撐盈利增長，惟德債 10Y 升破 3.1% 使 ERP 收斂至 3.87%。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 13.4,
+      "sdForwardPe": 1.85,
+      "minForwardPe": 9.8,
+      "maxForwardPe": 17.4,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 13.5
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 13.8
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 13.6
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 12.7
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 11.1
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 12.9
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 14.4
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 16.8
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 17.4
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 15.2
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 13.8
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 10.6
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 9.8
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 11.3
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 11.8
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 12.6
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 13.5
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 14.8
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 15.35
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 14.9
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 14.34
+        }
+      ]
+    }
+  },
+  {
+    "id": "FTSE100",
+    "order": 25,
+    "nameZh": "英國富時 100 指數",
+    "nameEn": "FTSE 100",
+    "region": "EU_LATAM",
+    "regionLabel": "歐洲與拉美",
+    "flag": "🇬🇧",
+    "currency": "GBP",
+    "quoteSpec": {
+      "cnbc": ".FTSE",
+      "qt": null,
+      "yahoo": "^FTSE",
+      "etfProxy": "EWU",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "英國 10Y 金邊國債",
+      "cnbcYieldSym": "GB10Y-GB",
+      "baselineYieldPct": 4.975
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 10618.33,
+      "refForwardPe": 11.53,
+      "refTrailingPe": 14.88,
+      "impliedForwardEps": 920.9306,
+      "impliedTrailingEps": 713.5974,
+      "pb": 1.88,
+      "impliedBvps": 5648.0479,
+      "dividendYieldPct": 3.52,
+      "impliedDps": 373.7652,
+      "ntmEpsGrowthPct": 29.1,
+      "ytdChangePct": 8.4,
+      "primarySource": "Siblis Research FTSE 100 (Nov 2026) / LSEG / Midgard Finance",
+      "methodologyNote": "採 Siblis Research 2026-11-30 FTSE 100 基準（Forward P/E 11.53x、Trailing P/E 14.88x）。金融、能源與礦業高股息權重拉低整體估值，同時受英國 10Y Gilt 近 5.0% 高利率影響。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 12.4,
+      "sdForwardPe": 1.6,
+      "minForwardPe": 9.6,
+      "maxForwardPe": 15.9,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 14.2
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 14.5
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 14.1
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 13.1
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 11.4
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 12.3
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 13.2
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 15.9
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 15.4
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 13.2
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 12.1
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 10.2
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 9.6
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 10.5
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 10.9
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 11.6
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 11.9
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 12.6
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 13.04
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 12.2
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 11.53
+        }
+      ]
+    }
+  },
+  {
+    "id": "CAC40",
+    "order": 26,
+    "nameZh": "法國 CAC 40 指數",
+    "nameEn": "CAC 40",
+    "region": "EU_LATAM",
+    "regionLabel": "歐洲與拉美",
+    "flag": "🇫🇷",
+    "currency": "EUR",
+    "quoteSpec": {
+      "cnbc": ".FCHI",
+      "qt": null,
+      "yahoo": "^FCHI",
+      "etfProxy": "EWQ",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "法國 10Y OAT 國債",
+      "cnbcYieldSym": "FR10Y-FR",
+      "baselineYieldPct": 4.409
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 8125.97,
+      "refForwardPe": 13.38,
+      "refTrailingPe": 15.46,
+      "impliedForwardEps": 607.3221,
+      "impliedTrailingEps": 525.6125,
+      "pb": 1.95,
+      "impliedBvps": 4167.1641,
+      "dividendYieldPct": 3.05,
+      "impliedDps": 247.8421,
+      "ntmEpsGrowthPct": 15.5,
+      "ytdChangePct": 3.9,
+      "primarySource": "Siblis Research CAC 40 (Nov 2026) / Midgard Finance",
+      "methodologyNote": "採 Siblis Research 2026-11-30 法國 CAC 40 基準（Forward P/E 13.38x、Trailing P/E 15.46x、CAPE 19.55x）。奢侈品與工業龍頭盈利穩健，惟法國 10Y OAT 殖利率 4.41% 較德債溢價擴大。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 14.15,
+      "sdForwardPe": 1.85,
+      "minForwardPe": 10.9,
+      "maxForwardPe": 18.4,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 14.6
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 15.0
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 14.7
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 13.8
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 11.9
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 13.5
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 14.9
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 17.6
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 18.4
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 16.5
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 15.2
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 11.6
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 10.9
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 12.7
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 12.9
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 13.6
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 13.4
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 14.5
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 15.22
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 14.1
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 13.38
+        }
+      ]
+    }
+  },
+  {
+    "id": "IBOV",
+    "order": 27,
+    "nameZh": "巴西聖保羅 Bovespa",
+    "nameEn": "Ibovespa (Bovespa)",
+    "region": "EU_LATAM",
+    "regionLabel": "歐洲與拉美",
+    "flag": "🇧🇷",
+    "currency": "BRL",
+    "quoteSpec": {
+      "cnbc": ".BVSP",
+      "qt": null,
+      "yahoo": "^BVSP",
+      "etfProxy": "EWZ",
+      "isEtfQuoted": false
+    },
+    "bondSpec": {
+      "labelZh": "巴西 10Y 國債",
+      "cnbcYieldSym": "BR10Y-BR",
+      "baselineYieldPct": 14.375
+    },
+    "calibration": {
+      "asOfDate": "2026-12-15",
+      "refPrice": 163663.91,
+      "refForwardPe": 7.97,
+      "refTrailingPe": 9.51,
+      "impliedForwardEps": 20534.995,
+      "impliedTrailingEps": 17209.6646,
+      "pb": 1.55,
+      "impliedBvps": 105589.6194,
+      "dividendYieldPct": 5.2,
+      "impliedDps": 8510.5233,
+      "ntmEpsGrowthPct": 19.3,
+      "ytdChangePct": 9.5,
+      "primarySource": "Siblis Research Brazil (Nov 2026) / B3 / iShares EWZ",
+      "methodologyNote": "採 Siblis Research 2026-11-30 巴西 Ibovespa 基準（Forward P/E 7.97x、Trailing P/E 9.51x、10Y 歷史均值約 10.4x）。商品與銀行股盈利率達 12.5%，惟當地 10Y 名義國債利率高達 14.38% 壓縮當地 ERP。"
+    },
+    "history10Y": {
+      "period": "2016Q4–2026Q4",
+      "meanForwardPe": 10.4,
+      "sdForwardPe": 1.95,
+      "minForwardPe": 6.4,
+      "maxForwardPe": 14.2,
+      "series": [
+        {
+          "date": "2016-12",
+          "fwdPe": 12.8
+        },
+        {
+          "date": "2017-06",
+          "fwdPe": 11.9
+        },
+        {
+          "date": "2017-12",
+          "fwdPe": 12.4
+        },
+        {
+          "date": "2018-06",
+          "fwdPe": 11.3
+        },
+        {
+          "date": "2018-12",
+          "fwdPe": 10.8
+        },
+        {
+          "date": "2019-06",
+          "fwdPe": 11.5
+        },
+        {
+          "date": "2019-12",
+          "fwdPe": 12.9
+        },
+        {
+          "date": "2020-06",
+          "fwdPe": 14.2
+        },
+        {
+          "date": "2020-12",
+          "fwdPe": 13.4
+        },
+        {
+          "date": "2021-06",
+          "fwdPe": 9.6
+        },
+        {
+          "date": "2021-12",
+          "fwdPe": 7.2
+        },
+        {
+          "date": "2022-06",
+          "fwdPe": 6.4
+        },
+        {
+          "date": "2022-12",
+          "fwdPe": 6.8
+        },
+        {
+          "date": "2023-06",
+          "fwdPe": 7.6
+        },
+        {
+          "date": "2023-12",
+          "fwdPe": 8.2
+        },
+        {
+          "date": "2024-06",
+          "fwdPe": 7.8
+        },
+        {
+          "date": "2024-12",
+          "fwdPe": 7.6
+        },
+        {
+          "date": "2025-06",
+          "fwdPe": 8.4
+        },
+        {
+          "date": "2025-12",
+          "fwdPe": 9.42
+        },
+        {
+          "date": "2026-06",
+          "fwdPe": 8.3
+        },
+        {
+          "date": "2026-12",
+          "fwdPe": 7.97
+        }
+      ]
+    }
+  }
+]

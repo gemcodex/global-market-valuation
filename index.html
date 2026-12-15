@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      var savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (_) {}
+  </script>
+  <title>全球股市 27 大指數即時估值總控台｜Forward P/E · 10Y 分位 · ERP</title>
+  <meta name="description" content="全球 27 大核心股票指數機構級即時估值總控台：涵蓋 Forward P/E (NTM)、10年歷史均值與 ±1SD/±2SD 分位通道、Trailing P/E、P/B、股息率、Forward PEG、當地與美債 10Y 雙基準股權風險溢價 ERP，以及單一指數 10 年歷史走勢與均值回歸目標點位試算。" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="全球估值" />
+  <meta name="theme-color" content="#0f2942" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./assets/valuation-ui.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <img src="./icon.svg" alt="" class="brand-icon" />
+        <h1>全球股市 27 大指數即時估值總控台</h1>
+        <span class="badge-tag">Forward P/E · 10Y 通道 · 雙基準 ERP</span>
+      </div>
+      <div class="nav-actions">
+        <a href="https://gemcodex.github.io/stock-research-models/" target="_blank" rel="noopener" class="nav-link">股票模型總控台 ↗</a>
+        <a href="https://gemcodex.github.io/oil-research/" target="_blank" rel="noopener" class="nav-link">油氣模型 ↗</a>
+        <a href="https://gemcodex.github.io/hkex-buyback-monitor/" target="_blank" rel="noopener" class="nav-link">港股回購 ↗</a>
+        <a href="./models/%E5%85%A8%E7%90%83%E8%82%A1%E5%B8%8227%E5%A4%A7%E6%8C%87%E6%95%B8%E4%BC%B0%E5%80%BC%E7%B8%BD%E8%A1%A8_ForwardPE_ERP.xlsx" class="nav-link" download>下載 Excel 底稿</a>
+        <button type="button" class="nav-btn secondary" id="btn-export-csv">匯出即時 CSV</button>
+        <button type="button" class="nav-btn" id="btn-refresh">刷新即時估值</button>
+        <div class="theme-toggle" role="group" aria-label="終端配色模式">
+          <button type="button" class="theme-btn" data-theme="system" aria-pressed="true">系統</button>
+          <button type="button" class="theme-btn" data-theme="light" aria-pressed="false">淺色</button>
+          <button type="button" class="theme-btn" data-theme="dark" aria-pressed="false">深色</button>
+        </div>
+        <a href="./__auth/logout" class="nav-link" title="在此裝置登出並重新上鎖">鎖定</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Live Status & Global ERP Benchmark Controls -->
+    <section class="status-banner" aria-label="即時連線狀態與 ERP 基準切換">
+      <div class="status-left">
+        <span class="dot" id="status-dot"></span>
+        <span id="status-text">正在載入全球 27 大指數估值快照與即時報價引擎…</span>
+      </div>
+      <div class="status-right">
+        <label style="cursor:pointer;display:inline-flex;align-items:center;gap:5px;">
+          <input type="checkbox" id="chk-auto" checked />
+          <span>每 60 秒自動重算</span>
+        </label>
+        <div class="erp-toggle-group" role="group" aria-label="股權風險溢價 ERP 無風險利率基準">
+          <button type="button" class="erp-btn" data-erp="LOCAL" aria-pressed="true">當地 10Y 國債基準</button>
+          <button type="button" class="erp-btn" data-erp="US10Y" aria-pressed="false">美債 10Y 統一基準</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live 10Y Sovereign Bond Yield Ticker Strip -->
+    <section class="bond-strip" id="bond-strip" aria-label="全球主要經濟體 10 年期國債即時殖利率"></section>
+
+    <!-- 4-Card KPI Summary -->
+    <section class="kpi-grid" id="kpi-grid" aria-label="全球估值關鍵摘要"></section>
+
+    <!-- Module 1: 10Y Valuation Channel Thermometer Overview -->
+    <section class="card" aria-labelledby="mod1-title">
+      <div class="section-head">
+        <div>
+          <h2 id="mod1-title">① 10 年歷史 Forward P/E 估值通道溫度計總覽</h2>
+          <p class="card-sub">軌道兩端對應 10 年歷史 -2SD（深綠極度低估）至 +2SD（深紅高估警戒），中央豎線為 10 年均值，圓點為實時動態位置；點擊任一卡片展開 10 年歷史走勢與點位試算。</p>
+        </div>
+      </div>
+      <div class="thermometer-grid" id="thermometer-grid"></div>
+    </section>
+
+    <!-- Module 2: Filterable & Sortable Master Matrix -->
+    <section class="card" aria-labelledby="mod2-title">
+      <div class="section-head">
+        <div>
+          <h2 id="mod2-title">② 全球 27 大核心指數 · 全指標即時估值矩陣表</h2>
+          <p class="card-sub">即時點位 ÷ 共識 NTM EPS 實時連動重算 Forward P/E、10Y 常態分位、Forward PEG 及雙基準股權風險溢價 (ERP)；點擊表頭即可排序，點擊列展開深度試算。</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="tabs" id="region-tabs" role="tablist" aria-label="市場板塊篩選">
+          <button type="button" class="tab-btn" role="tab" data-region="ALL" aria-selected="true">全部市場 (27)</button>
+          <button type="button" class="tab-btn" role="tab" data-region="GLOBAL" aria-selected="false">全球綜合 (3)</button>
+          <button type="button" class="tab-btn" role="tab" data-region="US" aria-selected="false">美股市場 (6)</button>
+          <button type="button" class="tab-btn" role="tab" data-region="HK_CN" aria-selected="false">中港市場 (6)</button>
+          <button type="button" class="tab-btn" role="tab" data-region="APAC" aria-selected="false">亞太市場 (7)</button>
+          <button type="button" class="tab-btn" role="tab" data-region="EU_LATAM" aria-selected="false">歐洲與拉美 (5)</button>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-pills" id="regime-pills" role="group" aria-label="估值區間過濾">
+            <button type="button" class="pill-btn" data-regime="ALL" aria-pressed="true">全部區間</button>
+            <button type="button" class="pill-btn" data-regime="DEEP_CHEAP" aria-pressed="false">極度低估 (&lt;-1SD)</button>
+            <button type="button" class="pill-btn" data-regime="CHEAP" aria-pressed="false">偏低估值</button>
+            <button type="button" class="pill-btn" data-regime="FAIR" aria-pressed="false">合理區間</button>
+            <button type="button" class="pill-btn" data-regime="WARM" aria-pressed="false">偏高估值</button>
+            <button type="button" class="pill-btn" data-regime="EXPENSIVE" aria-pressed="false">高估警戒 (&gt;+1SD)</button>
+          </div>
+          <input type="search" id="index-search" class="search-box-input" aria-label="搜尋指數名稱或代碼" placeholder="搜尋指數名稱或代碼（如 SPX、恒指、SOX、日經、KOSPI）" />
+        </div>
+      </div>
+
+      <div class="sr-only" id="sort-status" role="status" aria-live="polite"></div>
+
+      <div tabindex="0" role="region" aria-labelledby="matrix-caption" class="table-wrapper hide-mobile-table">
+        <table class="valuation-table" id="valuation-table">
+          <caption id="matrix-caption">全球 27 大主要股市指數即時 Forward P/E、10 年歷史分位、增長與股權風險溢價對照表（點擊欄位名稱可排序）</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-key="order" data-type="number" aria-sort="ascending">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">指數名稱 / 代碼</button>
+              </th>
+              <th scope="col" data-key="price" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">即時點位</button>
+              </th>
+              <th scope="col" data-key="changePct" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">日漲跌</button>
+              </th>
+              <th scope="col" data-key="forwardPe" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">Forward P/E</button>
+              </th>
+              <th scope="col" data-key="meanForwardPe" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">10Y 均值</button>
+              </th>
+              <th scope="col" data-key="percentile10Y" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">10Y 分位</button>
+              </th>
+              <th scope="col" data-key="zScore" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">Z-Score</button>
+              </th>
+              <th scope="col" data-key="trailingPe" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">Trailing P/E</button>
+              </th>
+              <th scope="col" data-key="pb" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">P/B</button>
+              </th>
+              <th scope="col" data-key="dividendYieldPct" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">股息率</button>
+              </th>
+              <th scope="col" data-key="ntmEpsGrowthPct" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">NTM 增長</button>
+              </th>
+              <th scope="col" data-key="forwardPeg" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">Fwd PEG</button>
+              </th>
+              <th scope="col" data-key="activeBondYieldPct" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable" id="th-bond-label">當地 10Y 債息</button>
+              </th>
+              <th scope="col" data-key="erpPct" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable" id="th-erp-label">ERP (當地)</button>
+              </th>
+              <th scope="col" data-key="meanReversionUpsidePct" data-type="number">
+                <button type="button" commandfor="valuation-table" command="--sort" aria-description="Sortable">回歸均值空間</button>
+              </th>
+            </tr>
+          </thead>
+          <tbody id="valuation-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="mobile-cards" id="mobile-cards"></div>
+    </section>
+
+    <!-- Module 3: Cross-Market Quadrant & ERP Ranking Charts -->
+    <section class="charts-grid" aria-label="跨市場估值象限與 ERP 排行圖">
+      <article class="card">
+        <div class="section-head">
+          <div>
+            <h2>③-A 跨市場象限圖：Forward P/E vs NTM EPS 預期增長率</h2>
+            <p class="card-sub">虛線射線代表 PEG = 1.0x（高性價比成長）與 PEG = 1.5x；氣泡越靠右下代表盈利高增長且估值更低。滑過氣泡查看詳情，點擊展開試算。</p>
+          </div>
+        </div>
+        <div class="svg-chart-wrap" id="scatter-chart-wrap"></div>
+      </article>
+
+      <article class="card">
+        <div class="section-head">
+          <div>
+            <h2 id="erp-chart-title">③-B 全球股市股權風險溢價排行 (ERP = 1/Fwd PE − 10Y 債息)</h2>
+            <p class="card-sub" id="erp-chart-sub">正值越高表示股票盈利率相較 10 年期國債越具吸引力；隨上方基準切換即時重排。</p>
+          </div>
+        </div>
+        <div class="svg-chart-wrap" id="erp-chart-wrap"></div>
+      </article>
+    </section>
+
+    <footer class="footer-note">
+      <div>數據透明聲明：MSCI ACWI / World / EM / China 追蹤美股旗艦 ETF 實時價格並校準於 MSCI 官方指數口徑；美股四大指數每日對齊 WSJ P/E &amp; Yields；台灣 10Y 公債 (1.85%) 與新加坡 10Y SGS (2.155%) 採核實基準利率。</div>
+      <div>僅供機構量化估值研究對照，不構成投資建議。</div>
+    </footer>
+  </main>
+
+  <div class="chart-tooltip" id="chart-tooltip" role="tooltip"></div>
+
+  <!-- Module 4: Single-Index 10Y Channel & Mean-Reversion Scenario Modal -->
+  <dialog id="index-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <h3 id="dialog-title">指數深度估值分析</h3>
+          <div class="dialog-sub" id="dialog-subtitle"></div>
+        </div>
+        <button type="button" class="dialog-close-btn" id="dialog-close-btn" aria-label="關閉視窗">關閉 ✕</button>
+      </div>
+
+      <div class="dialog-body">
+        <div class="dialog-kpis" id="dialog-kpis"></div>
+
+        <div>
+          <h4 style="margin:0 0 6px;font-size:14px;">10 年歷史 Forward P/E 走勢與 ±1SD / ±2SD 通道</h4>
+          <div class="svg-chart-wrap" id="dialog-history-chart"></div>
+        </div>
+
+        <div>
+          <h4 style="margin:0 0 6px;font-size:14px;">均值回歸目標點位矩陣（固定當前共識 NTM EPS）</h4>
+          <div class="reversion-table-wrap">
+            <table class="reversion-table" id="dialog-reversion-table"></table>
+          </div>
+        </div>
+
+        <div class="scenario-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <h4 style="margin:0;font-size:14px;">④ 互動式雙因子點位試算器（目標 Forward P/E × NTM EPS 盈利修正）</h4>
+            <button type="button" class="preset-btn" id="btn-reset-scenario">重設為現價基準</button>
+          </div>
+          <div class="preset-row" id="scenario-presets"></div>
+          <div class="scenario-sliders">
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="slider-pe">目標 Forward P/E 倍數</label>
+                <span id="val-slider-pe">15.00x</span>
+              </div>
+              <input type="range" id="slider-pe" min="4" max="36" step="0.1" value="15" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="slider-eps">NTM EPS 預期盈利修正 (%)</label>
+                <span id="val-slider-eps">0.0%</span>
+              </div>
+              <input type="range" id="slider-eps" min="-30" max="40" step="0.5" value="0" />
+            </div>
+          </div>
+          <div class="scenario-result" id="scenario-result"></div>
+        </div>
+
+        <div class="attribution-box" id="dialog-attribution"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./assets/live-valuation-engine.js"></script>
+  <script src="./assets/dashboard-app.js"></script>
+</body>
+</html>

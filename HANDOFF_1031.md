@@ -1,6 +1,6 @@
 # HANDOFF_1031 — 全球股市 27 大核心指數即時估值網站 (`global-market-valuation`)
 
-**STATUS**: IN_PROGRESS (Stage 2 Complete — 27/27 Indices Snapshot & Excel/CSV Generated)
+**STATUS**: IN_PROGRESS (Stage 3 Complete — Full Frontend Dashboard & Live Engine Built)
 **Repository**: `gemcodex/global-market-valuation` (`/home/antigravity/gemcodex/global-market-valuation`)
 **Cross-link target**: `/home/antigravity/gemcodex/stock-research-models`
 
@@ -18,16 +18,14 @@
   - `data/shards/us_global.json`（9 隻）、`data/shards/hk_cn.json`（6 隻）、`data/shards/apac.json`（7 隻）、`data/shards/eu_latam.json`（5 隻）
   - `data/valuation-snapshot.json`（已實測產出 27 隻指數即時估值快照）
   - `models/全球股市27大指數估值總表_ForwardPE_ERP.xlsx`（4 分頁 OpenXML 實測生成）與 `models/global_market_valuation_latest.csv`（28 列 UTF-8 BOM）
+- **前端介面與即時引擎**：
+  - `assets/valuation-ui.css`、`assets/live-valuation-engine.js`、`index.html`、`assets/dashboard-app.js`
 
 ---
 
 ## 2. 待完成項目清單（依序檢核）
 - [x] **Stage 2 — 補齊剩餘 12 隻指數分片與快照生成**（已完成 27/27 並通過實測）
-- [ ] **Stage 3 — 前端完整互動介面**：
-  - `assets/valuation-ui.css`（機構級設計、`color-scheme: light dark` + `light-dark()` + Fallback、手機 `390px` 零橫滾）
-  - `assets/live-valuation-engine.js`（`window.GlobalValuationEngine`：每 60 秒 CNBC CORS + `qt.gtimg.cn` 刷價重算 Forward PE / 分位 / PEG / ERP + CSV 匯出）
-  - `index.html`（四大模組：10Y 通道溫度計、可排序矩陣表、SVG 散點象限 & ERP 排行圖、`<dialog closedby="any">` 10Y 走勢與均值回歸雙滑桿試算）
-  - `assets/dashboard-app.js`
+- [x] **Stage 3 — 前端完整互動介面**（四大模組、淺深主題切換、即時刷價與 CSV 匯出已完成）
 - [ ] **Stage 4 — 文件與雙向導流**：
   - `README.md`、`VALUATION_METHODOLOGY_REPORT.md`
   - 更新 `/home/antigravity/gemcodex/stock-research-models/index.html` 與 `README.md` 加上雙向導流連結

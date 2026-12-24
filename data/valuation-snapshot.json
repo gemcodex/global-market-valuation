@@ -1,6 +1,6 @@
 {
-  "updatedAtUtc": "2026-12-24T20:37:23Z",
-  "updatedAtHkt": "2026-12-25 04:37:23 HKT",
+  "updatedAtUtc": "2026-12-24T21:33:34Z",
+  "updatedAtHkt": "2026-12-25 05:33:34 HKT",
   "us10YYieldPct": 5.028,
   "bonds": {
     "US10Y": {
@@ -2707,9 +2707,9 @@
       },
       "live": {
         "price": 60615.39,
-        "changePct": 0.7,
+        "changePct": 0.0,
         "quoteSource": "cnbc_live",
-        "quoteTime": "2026-12-24T15:45:03.000+0900",
+        "quoteTime": "2026-12-24",
         "isLive": true,
         "forwardPe": 14.5294,
         "trailingPe": 18.3414,
@@ -2873,9 +2873,9 @@
       },
       "live": {
         "price": 3925.33,
-        "changePct": 0.66,
+        "changePct": 0.0,
         "quoteSource": "cnbc_live",
-        "quoteTime": "2026-12-24T15:30:02.000+0900",
+        "quoteTime": "2026-12-24",
         "isLive": true,
         "forwardPe": 14.1529,
         "trailingPe": 17.0043,

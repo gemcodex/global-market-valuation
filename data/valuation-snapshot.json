@@ -1,6 +1,6 @@
 {
-  "updatedAtUtc": "2026-12-25T17:35:31Z",
-  "updatedAtHkt": "2026-12-26 01:35:31 HKT",
+  "updatedAtUtc": "2026-12-25T18:42:45Z",
+  "updatedAtHkt": "2026-12-26 02:42:45 HKT",
   "us10YYieldPct": 5.028,
   "bonds": {
     "US10Y": {
@@ -36,10 +36,10 @@
     "JP10Y-JP": {
       "symbol": "JP10Y-JP",
       "labelZh": "日本 10Y 國債",
-      "yieldPct": 2.727,
-      "changePct": -0.0457,
+      "yieldPct": 2.723,
+      "changePct": -0.0149,
       "baselineYieldPct": 2.562,
-      "quoteTime": "2026-12-25T18:00:23.000+0900",
+      "quoteTime": "2026-12-26T03:26:16.000+0900",
       "source": "cnbc_live",
       "isLive": true
     },
@@ -2719,9 +2719,9 @@
         "forwardEarningsYieldPct": 6.9249,
         "zScore": -1.1059,
         "percentile10Y": 13.4392,
-        "local10YYieldPct": 2.727,
+        "local10YYieldPct": 2.723,
         "us10YYieldPct": 5.028,
-        "erpLocalPct": 4.1979,
+        "erpLocalPct": 4.2019,
         "erpUsPct": 1.8969,
         "targetMinus2SdPrice": 51105.9551,
         "upsideMinus2SdPct": -15.1699,
@@ -2885,9 +2885,9 @@
         "forwardEarningsYieldPct": 7.0916,
         "zScore": -0.1533,
         "percentile10Y": 43.9093,
-        "local10YYieldPct": 2.727,
+        "local10YYieldPct": 2.723,
         "us10YYieldPct": 5.028,
-        "erpLocalPct": 4.3646,
+        "erpLocalPct": 4.3686,
         "erpUsPct": 2.0636,
         "targetMinus2SdPrice": 2912.1845,
         "upsideMinus2SdPct": -25.5379,

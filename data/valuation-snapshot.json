@@ -1,6 +1,6 @@
 {
-  "updatedAtUtc": "2026-12-25T13:50:42Z",
-  "updatedAtHkt": "2026-12-25 21:50:42 HKT",
+  "updatedAtUtc": "2026-12-25T14:43:39Z",
+  "updatedAtHkt": "2026-12-25 22:43:39 HKT",
   "us10YYieldPct": 5.028,
   "bonds": {
     "US10Y": {
@@ -1575,7 +1575,7 @@
       },
       "live": {
         "price": 9743.253,
-        "changePct": -0.9,
+        "changePct": 0.0,
         "quoteSource": "cnbc_live",
         "quoteTime": "2026-12-24",
         "isLive": true,

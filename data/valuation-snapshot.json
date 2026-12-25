@@ -1,6 +1,6 @@
 {
-  "updatedAtUtc": "2026-12-25T10:40:03Z",
-  "updatedAtHkt": "2026-12-25 18:40:03 HKT",
+  "updatedAtUtc": "2026-12-25T13:50:42Z",
+  "updatedAtHkt": "2026-12-25 21:50:42 HKT",
   "us10YYieldPct": 5.028,
   "bonds": {
     "US10Y": {
@@ -19,7 +19,7 @@
       "yieldPct": 4.0181,
       "changePct": 0.0,
       "baselineYieldPct": 3.829,
-      "quoteTime": "2026-12-25T00:24:01.000+0000",
+      "quoteTime": "2026-12-25T12:54:02.000+0000",
       "source": "cnbc_live",
       "isLive": true
     },
@@ -29,7 +29,7 @@
       "yieldPct": 1.543,
       "changePct": -0.0093,
       "baselineYieldPct": 1.504,
-      "quoteTime": "2026-12-25T05:01:00.000-0500",
+      "quoteTime": "2026-12-25T06:56:00.000-0500",
       "source": "cnbc_live",
       "isLive": true
     },

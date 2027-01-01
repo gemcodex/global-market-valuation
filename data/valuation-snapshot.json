@@ -1,6 +1,6 @@
 {
-  "updatedAtUtc": "2027-01-01T02:51:17Z",
-  "updatedAtHkt": "2027-01-01 10:51:17 HKT",
+  "updatedAtUtc": "2027-01-01T03:49:19Z",
+  "updatedAtHkt": "2027-01-01 11:49:19 HKT",
   "us10YYieldPct": 5.2,
   "bonds": {
     "US10Y": {
@@ -56,10 +56,10 @@
     "IN10Y-IN": {
       "symbol": "IN10Y-IN",
       "labelZh": "印度 10Y 國債",
-      "yieldPct": 7.31,
-      "changePct": -0.266,
+      "yieldPct": 7.329,
+      "changePct": -0.128,
       "baselineYieldPct": 7.193,
-      "quoteTime": "2026-12-31T06:30:10.000-0500",
+      "quoteTime": "2026-12-31T22:49:08.000-0500",
       "source": "cnbc_live",
       "isLive": true
     },
@@ -3383,9 +3383,9 @@
         "forwardEarningsYieldPct": 5.056,
         "zScore": -0.3124,
         "percentile10Y": 37.7379,
-        "local10YYieldPct": 7.31,
+        "local10YYieldPct": 7.329,
         "us10YYieldPct": 5.2,
-        "erpLocalPct": -2.254,
+        "erpLocalPct": -2.273,
         "erpUsPct": -0.144,
         "targetMinus2SdPrice": 20666.7335,
         "upsideMinus2SdPct": -18.3453,
@@ -3869,9 +3869,9 @@
       },
       "live": {
         "price": 662.68,
-        "changePct": -0.05,
+        "changePct": 0.0,
         "quoteSource": "cnbc_live",
-        "quoteTime": "2026-12-31T17:00:00.000+0000",
+        "quoteTime": "2026-12-31",
         "isLive": true,
         "forwardPe": 13.9599,
         "trailingPe": 16.0675,
